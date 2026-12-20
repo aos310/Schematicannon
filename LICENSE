@@ -1,21 +1,33 @@
-MIT License
+版权所有 © 2026 拾木空间。保留所有权利。
+Copyright (c) 2026 拾木空间. All rights reserved.
 
-Copyright (c) 2026 Shezre
+本软件（含全部源代码、样式、贴图资源、图标数据及文档，以下统称"本作品"）
+由「拾木空间」独立创作，著作权及相关知识产权归版权所有者全部享有。
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+未经版权所有者事先书面许可，任何个人或组织不得实施下列行为：
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+  1. 复制、转载、镜像、分发本作品的全部或任何部分；
+  2. 修改、改编、翻译、反编译、反混淆本作品，或基于本作品进行二次创作；
+  3. 将本作品的整体或任何部分用于商业用途、打包出售或作为付费服务提供；
+  4. 删除、遮盖或变更本声明及作品中的任何版权标识；
+  5. 以任何方式规避本作品采取的技术保护措施。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+违反上述任一条款者，版权所有者保留依法追究其民事、行政乃至刑事责任的权利。
+
+----------------------------------------------------------------
+免责声明
+
+本作品按"现状"（AS IS）提供，不附带任何明示或暗示的保证，包括但不限于
+对适销性、特定用途适用性及不侵权的保证。在法律允许的最大范围内，
+版权所有者对因使用或无法使用本作品而产生的任何损失不承担责任。
+
+----------------------------------------------------------------
+ Minecraft 相关说明
+
+本作品为第三方投影（Litematic）查看与预览工具，与 Mojang Studios、
+Microsoft 及 Minecraft 官方无任何关联、背书或授权关系。
+"Minecraft" 及相关资源名称为各自权利人的商标。
+作品中使用的方块贴图等资源仅用于还原方块外观之目的。
+
+----------------------------------------------------------------
+如需获得授权，请通过项目发布渠道联系版权所有者。

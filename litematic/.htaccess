@@ -1,0 +1,6 @@
+Options -Indexes -ExecCGI
+RemoveHandler .php .phtml .php3 .php5 .php7 .phar .cgi .pl .py .sh
+AddType text/plain .php .phtml .php3 .php5 .php7 .phar .cgi .pl .py .sh
+<FilesMatch "\.(?i:php|phtml|phar|cgi|pl|py|sh|exe|bat|cmd)$">
+Require all denied
+</FilesMatch>
