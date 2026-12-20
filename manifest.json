@@ -1,0 +1,354 @@
+{
+  "version": "v94",
+  "count": 58,
+  "files": [
+    {
+      "path": "assets/blocks-atlas.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/blocks-atlas.png",
+      "sha256": "8d13071cc2a55f6778758d879cb9a34134c32d0641d67af4a4107ef172f716c3",
+      "size": 587466
+    },
+    {
+      "path": "assets/blocks-atlas.webp",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/blocks-atlas.webp",
+      "sha256": "2f592f09c38e9217b2a17fb6100e3ebf7ae3451bc143b0c6dbaf85d16ff0c0f9",
+      "size": 442036
+    },
+    {
+      "path": "assets/destroy.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/destroy.png",
+      "sha256": "afd1e9fa0f687ab8487fbbe6fb792948cb1d327ab6847996b08d6665ff8e29a2",
+      "size": 687
+    },
+    {
+      "path": "assets/font.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/font.png",
+      "sha256": "332fa214f576b04ce4e0f9220a212a7d09c98fa7cdcbca4a5d89a96a9743a759",
+      "size": 104076
+    },
+    {
+      "path": "assets/gui/clouds.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/clouds.png",
+      "sha256": "b325500d7272b79136aa3626ad181ff204db14ef2c712a7b29cd18187105db71",
+      "size": 3976
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/scroller.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/scroller.png",
+      "sha256": "bbd2e9c7a41c5b2c9b95933c2115a12a46657ad114495632e13daaa9b25a13e6",
+      "size": 87
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/scroller_disabled.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/scroller_disabled.png",
+      "sha256": "75924aba42ca1b957893359e29b28b97b664189639ea920d6dbf96c568966f07",
+      "size": 87
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_selected_1.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_selected_1.png",
+      "sha256": "02b5bb1807e65eb1a0c98a34ab7252e5033b6ea4276a5de993f239cab28c3505",
+      "size": 110
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_selected_2.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_selected_2.png",
+      "sha256": "fd16ed172b37f650594eecd8bb80e63a5b3b2938265f7a3f778e932e135f95d9",
+      "size": 113
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_selected_3.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_selected_3.png",
+      "sha256": "fd16ed172b37f650594eecd8bb80e63a5b3b2938265f7a3f778e932e135f95d9",
+      "size": 113
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_selected_4.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_selected_4.png",
+      "sha256": "fd16ed172b37f650594eecd8bb80e63a5b3b2938265f7a3f778e932e135f95d9",
+      "size": 113
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_selected_5.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_selected_5.png",
+      "sha256": "fd16ed172b37f650594eecd8bb80e63a5b3b2938265f7a3f778e932e135f95d9",
+      "size": 113
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_selected_6.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_selected_6.png",
+      "sha256": "fd16ed172b37f650594eecd8bb80e63a5b3b2938265f7a3f778e932e135f95d9",
+      "size": 113
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_selected_7.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_selected_7.png",
+      "sha256": "1e6766cb53b40d5e205c2ab21a057c14ae10561c41e2d19fa7945a65fffcb32f",
+      "size": 113
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_unselected_1.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_unselected_1.png",
+      "sha256": "77683b58578d11e79ed1c540ab1e5091901d1047f935dd9bfb49393b358a264c",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_unselected_2.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_unselected_2.png",
+      "sha256": "77683b58578d11e79ed1c540ab1e5091901d1047f935dd9bfb49393b358a264c",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_unselected_3.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_unselected_3.png",
+      "sha256": "77683b58578d11e79ed1c540ab1e5091901d1047f935dd9bfb49393b358a264c",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_unselected_4.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_unselected_4.png",
+      "sha256": "77683b58578d11e79ed1c540ab1e5091901d1047f935dd9bfb49393b358a264c",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_unselected_5.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_unselected_5.png",
+      "sha256": "77683b58578d11e79ed1c540ab1e5091901d1047f935dd9bfb49393b358a264c",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_unselected_6.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_unselected_6.png",
+      "sha256": "77683b58578d11e79ed1c540ab1e5091901d1047f935dd9bfb49393b358a264c",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_bottom_unselected_7.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_bottom_unselected_7.png",
+      "sha256": "77683b58578d11e79ed1c540ab1e5091901d1047f935dd9bfb49393b358a264c",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_inventory.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_inventory.png",
+      "sha256": "aa64813e86df1ec631a2f22186019d1a8a0cfe7a052d3259ab25fd26e5493cfe",
+      "size": 456
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_item_search.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_item_search.png",
+      "sha256": "5beb338993747a964b0a8a8d30f0b3b964dbfab09c7fd0d2ef470b863a3fccca",
+      "size": 339
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_items.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_items.png",
+      "sha256": "c47d5210d497ac69f0639fbcebfeea0e906b74c83712b6167f7848af8699ec48",
+      "size": 321
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_selected_1.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_selected_1.png",
+      "sha256": "a42984c5b9fa520a59f15002f070d72e3812575c5e491ee537e39d9d8eb124b4",
+      "size": 114
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_selected_2.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_selected_2.png",
+      "sha256": "94b4c0c5310a811946ab6042940a3926e197c7396669afa8a2abd5d44d06ac30",
+      "size": 115
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_selected_3.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_selected_3.png",
+      "sha256": "94b4c0c5310a811946ab6042940a3926e197c7396669afa8a2abd5d44d06ac30",
+      "size": 115
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_selected_4.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_selected_4.png",
+      "sha256": "94b4c0c5310a811946ab6042940a3926e197c7396669afa8a2abd5d44d06ac30",
+      "size": 115
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_selected_5.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_selected_5.png",
+      "sha256": "94b4c0c5310a811946ab6042940a3926e197c7396669afa8a2abd5d44d06ac30",
+      "size": 115
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_selected_6.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_selected_6.png",
+      "sha256": "94b4c0c5310a811946ab6042940a3926e197c7396669afa8a2abd5d44d06ac30",
+      "size": 115
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_selected_7.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_selected_7.png",
+      "sha256": "f7804e815df99b3e91617970b326c041fa753542da1b36b8f05f73d4bdf4e5f3",
+      "size": 114
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_unselected_1.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_unselected_1.png",
+      "sha256": "74a911839ae62153cd636b5e400a852424eec744132dfc7bf556387e6fd75644",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_unselected_2.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_unselected_2.png",
+      "sha256": "74a911839ae62153cd636b5e400a852424eec744132dfc7bf556387e6fd75644",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_unselected_3.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_unselected_3.png",
+      "sha256": "74a911839ae62153cd636b5e400a852424eec744132dfc7bf556387e6fd75644",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_unselected_4.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_unselected_4.png",
+      "sha256": "74a911839ae62153cd636b5e400a852424eec744132dfc7bf556387e6fd75644",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_unselected_5.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_unselected_5.png",
+      "sha256": "74a911839ae62153cd636b5e400a852424eec744132dfc7bf556387e6fd75644",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_unselected_6.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_unselected_6.png",
+      "sha256": "74a911839ae62153cd636b5e400a852424eec744132dfc7bf556387e6fd75644",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/creative_inventory/tab_top_unselected_7.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/creative_inventory/tab_top_unselected_7.png",
+      "sha256": "74a911839ae62153cd636b5e400a852424eec744132dfc7bf556387e6fd75644",
+      "size": 106
+    },
+    {
+      "path": "assets/gui/container/inventory.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/container/inventory.png",
+      "sha256": "c2f850076ad7ebd7a1b27d017fe5f66ac388f54de374de988cb79f86b1d59a65",
+      "size": 454
+    },
+    {
+      "path": "assets/gui/icons/compass.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/icons/compass.png",
+      "sha256": "4b1899c7d50f377d75297120dfbb66f2699cc8dfc8b1ad8d8ed9d075c1a9b402",
+      "size": 208
+    },
+    {
+      "path": "assets/gui/sprites/container/slot.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/container/slot.png",
+      "sha256": "11d26999221149d67619689e11fef2367b47ca2e8ac7c7fe9817846268da7f80",
+      "size": 83
+    },
+    {
+      "path": "assets/gui/sprites/container/slot_highlight_back.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/container/slot_highlight_back.png",
+      "sha256": "6e844a8cf0ae479e3c3846b6e9a004ac805e937bf9889b4f605bba270b3b47f7",
+      "size": 82
+    },
+    {
+      "path": "assets/gui/sprites/container/slot_highlight_front.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/container/slot_highlight_front.png",
+      "sha256": "7612266799b7c7bdec2a9ef562fd1c0ec7ae28c048d3e0f7ed5e08a2cc2ced26",
+      "size": 82
+    },
+    {
+      "path": "assets/gui/sprites/hud/crosshair.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/hud/crosshair.png",
+      "sha256": "5dc5e55cd66df2f27fefbd98bb97770844b0d2c24aaada16fe271b35b071e65e",
+      "size": 81
+    },
+    {
+      "path": "assets/gui/sprites/hud/hotbar.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/hud/hotbar.png",
+      "sha256": "57aad603aafc75cea079d8db04b3029c1b1b5501eb0799971ccaf858876f52a7",
+      "size": 1872
+    },
+    {
+      "path": "assets/gui/sprites/hud/hotbar_offhand_left.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/hud/hotbar_offhand_left.png",
+      "sha256": "bf977c5d4123fa1b8353d1f8977c5aa68fe085e9c4e6a3bd173ec288d3254eb6",
+      "size": 850
+    },
+    {
+      "path": "assets/gui/sprites/hud/hotbar_offhand_right.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/hud/hotbar_offhand_right.png",
+      "sha256": "8c72431a342a1768ac86eea8ff6462ff6cd8561655d8f84d348bd9bd104dbe52",
+      "size": 917
+    },
+    {
+      "path": "assets/gui/sprites/hud/hotbar_selection.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/hud/hotbar_selection.png",
+      "sha256": "8c1e1cd977cce0c3a2aaf04036af4904426dafd1a6f4db9665b0d8be1468e80a",
+      "size": 504
+    },
+    {
+      "path": "assets/gui/sprites/widget/button.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/widget/button.png",
+      "sha256": "0a2e159360200a39e0c7e9c0db0e6aa034ba4e1f8d99698c004084b5ba6e94cb",
+      "size": 1699
+    },
+    {
+      "path": "assets/gui/sprites/widget/button_highlighted.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/widget/button_highlighted.png",
+      "sha256": "1fcd15ad8971b1e846f848b2211d631f51b9b6533d99ca392a5799af7e9854f9",
+      "size": 1703
+    },
+    {
+      "path": "assets/gui/sprites/widget/scroller.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/widget/scroller.png",
+      "sha256": "597fe534e56c7028ff948a57d30ac6e9ca4073da8df1b0c51d002bdac8f24acc",
+      "size": 75
+    },
+    {
+      "path": "assets/gui/sprites/widget/scroller_background.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/widget/scroller_background.png",
+      "sha256": "0955e3a96511b678ac3e86b6c71fe5548b105c27ca1286ab05268c4789767be0",
+      "size": 68
+    },
+    {
+      "path": "assets/gui/sprites/widget/slot_frame.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/widget/slot_frame.png",
+      "sha256": "918cb908b0afaa7524f59f2276e5deb2b14b7a406a2a5930efd8de5baa250b6e",
+      "size": 767
+    },
+    {
+      "path": "assets/gui/sprites/widget/text_field.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/widget/text_field.png",
+      "sha256": "612f7835250f9d8477efbe54b9602ad800bbde89e2c983efc3f4bfbb80fb57d0",
+      "size": 98
+    },
+    {
+      "path": "assets/gui/sprites/widget/text_field_highlighted.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/gui/sprites/widget/text_field_highlighted.png",
+      "sha256": "5495b8c462529aea99e953a67916026de845eeb6065cccf2b4a093d10f9151bb",
+      "size": 98
+    },
+    {
+      "path": "assets/items-atlas.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/assets/items-atlas.png",
+      "sha256": "67d42d31b14b07b8d6552e362638efb05045e55b3adc93c894c406e1db24703c",
+      "size": 1524632
+    },
+    {
+      "path": "litematic/官方全方块图集_2048x2224.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/litematic/官方全方块图集_2048x2224.png",
+      "sha256": "9db87905e2085a87d9b68e1cf05497560f8160920f5f64fda9235e634c6ae85c",
+      "size": 2909015
+    },
+    {
+      "path": "litematic/用户上传_teahouse-atlas.png",
+      "url": "https://cdn.jsdelivr.net/gh/Shezre/Schematicannon@assets-cdn/litematic/用户上传_teahouse-atlas.png",
+      "sha256": "2d0913edf6b405612b13c69d46573d53114280adc8acf5d207dddd1af379a613",
+      "size": 887722
+    }
+  ]
+}
